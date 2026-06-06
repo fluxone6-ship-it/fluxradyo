@@ -1,0 +1,212 @@
+[
+    {
+        "radyo_name": "TRT RADYO 1",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_Radyo_1_logo.svg/3840px-TRT_Radyo_1_logo.svg.png",
+        "radyo_url": "https://trt.radyotvonline.net/trt1",
+        "radyo_kategori": "GENEL"
+    },
+	 {
+        "radyo_name": "A SPOR RADYO",
+        "radyo_logo": "https://dinle.fm/wp-content/uploads/2026/01/A-Spor-Radyo-FM-Dinle.webp",
+        "radyo_url": "https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8",
+        "radyo_kategori": "SPOR"
+    },
+    {
+        "radyo_name": "RADYO SPOR",
+        "radyo_logo": "https://radyospor.com/_next/image?url=https%3A%2F%2Fcdn.ajansspor.com%2Fradyospor%2Fphoto%2F2025%2F07%2Fe8001869-2b07-40a8-bbaa-f775e647616d.webp&w=640&q=75",
+        "radyo_url": "https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8",
+        "radyo_kategori": "SPOR"
+    },
+    {
+        "radyo_name": "A HABER RADYO",
+        "radyo_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4mevMmfUz2nG6AajaN3XEOtPODgDr4Ip75w&s",
+        "radyo_url": "https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8",
+        "radyo_kategori": "HABER"
+    },
+    {
+        "radyo_name": "CNN TÜRK RADYO",
+        "radyo_logo": "https://image.kanald.com.tr/i/kanald/100/1200x0/63aaaa6d933ccb07f092ea97.jpg",
+        "radyo_url": "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8",
+        "radyo_kategori": "HABER"
+    },
+    {
+        "radyo_name": "HABER TÜRK RADYO",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/a/a8/Habert%C3%BCrk_Radyo_logosu.png",
+        "radyo_url": "https://haberturkradyo.radyotvonline.net/haberturkradyo",
+        "radyo_kategori": "HABER"
+    },
+    {
+        "radyo_name": "NTV HABER RADYO",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/c/ce/NTV_Radyo_logosu.png",
+        "radyo_url": "http://ntvrdsc.radyotvonline.com/stream",
+        "radyo_kategori": "HABER"
+    },
+    {
+        "radyo_name": "TRT RADYO HABER",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/TRT_Radyo_Haber_logo.svg/3840px-TRT_Radyo_Haber_logo.svg.png",
+        "radyo_url": "https://rd-trtradyohaber.medya.trt.com.tr/master.m3u8",
+        "radyo_kategori": "HABER"
+    },
+    {
+        "radyo_name": "ALEM FM",
+        "radyo_logo": "https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png",
+        "radyo_url": "https://turkmedya.radyotvonline.net/alemfmaac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "BEST FM",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/archive/9/9b/20191115164648%21Best_FM.png",
+        "radyo_url": "https://officialbestfm.radyotvonline.net/bestfmofficial",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "FENOMEN TÜRK",
+        "radyo_logo": "https://cdn.radyofenomen.com/image/300x300/u/Channels/v2/logo_40.png",
+        "radyo_url": "https://live.radyofenomen.com/fenomenturk/abr/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "JOY FM",
+        "radyo_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuV9hjQywmoVraQ04WkMaauA_38Gb-pujp3w&s",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_FMAAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "JOY TÜRK",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/6/61/JoyTurk_logosu.png",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK128AAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "JOY TÜRK AKUSTİK",
+        "radyo_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS8FFTMXgsWZREdRswK_dNcWT39ZYb8cV4dQ&s",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_AKUSTIK128AAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "JOY TÜRK ROCK",
+        "radyo_logo": "https://static2.mytuner.mobi/media/tvos_radios/uca6fjdcdj7c.png",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/JOYTURK_ROCK32AAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "KAFA RADYO",
+        "radyo_logo": "https://yasgunu.kafaradyo.com/wp-content/uploads/2026/01/KAFA-RADYO-LOGO-Beyaz-1024x532.png",
+        "radyo_url": "https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "KRAL FM",
+        "radyo_logo": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2961.png?v=4",
+        "radyo_url": "https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "KRALPOP RADYO",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/9/9f/Kral_Pop_logosu.png",
+        "radyo_url": "https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "METRO FM",
+        "radyo_logo": "https://mediacdns.karnaval.com/media/station_media/2/logos/mono_logo.png?v=020624105345",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FMAAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "POWERTÜRK FM",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/2/24/Powert%C3%BCrk_FM_logosu.png",
+        "radyo_url": "https://live.powerapp.com.tr/powerturk/abr/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "RADYO 7",
+        "radyo_logo": "https://play-lh.googleusercontent.com/SEG2Xr2wtL_ay_tW8sMQx2GRgf8p5M7WYUBnm-70mBPy2-A98q_t3SYTrR0B55gxQg",
+        "radyo_url": "https://moondigitaledge.radyotvonline.net/radyo7/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "RADYO D",
+        "radyo_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpBiSTyk8ytujbWOGeKYxckr6Bfy351Wmi6Q&s",
+        "radyo_url": "https://moondigitaledge2.radyotvonline.net/radyod/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "RADYO FENOMEN",
+        "radyo_logo": "https://cdn.radyofenomen.com/image/300x300/u/Channels/v2/logo_20.png",
+        "radyo_url": "https://live.radyofenomen.com/fenomen/abr/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "RADYO TURKUAZ",
+        "radyo_logo": "https://dinle.fm/wp-content/uploads/2026/01/Radyo-Turkuvaz-dinle.webp",
+        "radyo_url": "https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "RADYO VİVA",
+        "radyo_logo": "https://www.radyoviva.com.tr/viva-logo.png",
+        "radyo_url": "https://radyoviva.radyotvonline.net/radyovivaaac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "SHOW RADYO",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/archive/e/e7/20100214152849%21Showradyo.jpg",
+        "radyo_url": "https://showradyo.radyotvonline.net/showradyoaac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "SLOW TÜRK",
+        "radyo_logo": "https://www.slowturk.com.tr/_next/image?url=https%3A%2F%2Fd3cynltizvi9oa.cloudfront.net%2Fimage%2F85%2F330x175%2Flogo_86effc2be4.webp.webp&w=384&q=75",
+        "radyo_url": "https://radyo.duhnet.tv/slowturk",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "SUPER FM",
+        "radyo_logo": "https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_2959.png?v=4",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FMAAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "TRT FM",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/TRT_FM_logo.svg/1280px-TRT_FM_logo.svg.png",
+        "radyo_url": "https://rd-trtfm.medya.trt.com.tr/master.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "TRT TÜRKÜ",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/TRT_T%C3%BCrk%C3%BC_logo.svg/3840px-TRT_T%C3%BCrk%C3%BC_logo.svg.png",
+        "radyo_url": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "TRT TÜRKÜ",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/TRT_Na%C4%9Fme_logo.svg/960px-TRT_Na%C4%9Fme_logo.svg.png",
+        "radyo_url": "https://rd-trtturku.medya.trt.com.tr/master.m3u8",
+        "radyo_kategori": "MÜZİK"
+    },
+    {
+        "radyo_name": "VİRGİN RADİO TÜRKİYE",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/tr/archive/b/ba/20200515123031%21Virgin_Radio.png",
+        "radyo_url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO32AAC.aac",
+        "radyo_kategori": "MÜZİK"
+    },
+	{
+        "radyo_name": "DİYANET RADYO",
+        "radyo_logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Diyanet_Radyo_logo.svg/1280px-Diyanet_Radyo_logo.svg.png",
+        "radyo_url": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c1171d7d2a.smil/playlist.m3u8",
+        "radyo_kategori": "DİN"
+    },
+    {
+        "radyo_name": "LALEGÜL FM",
+        "radyo_logo": "https://lalegulfm.com.tr/images/lalegul_logo_transparan.png",
+        "radyo_url": "https://icecast.netmedya.net/lalegulfm",
+        "radyo_kategori": "DİN"
+    },
+    {
+        "radyo_name": "RADYO VAV",
+        "radyo_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7zXTQ7yNCUl6chOnk0KLp-teXsDLPjocDdw&s",
+        "radyo_url": "https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8",
+        "radyo_kategori": "DİN"
+    }
+]
